@@ -1,0 +1,21 @@
+{
+  "name": "vn-trademark-noip-ip-toolkit",
+  "version": "1.0.0",
+  "displayName": "Bộ công cụ Nhãn hiệu & Cục SHTT Việt Nam",
+  "description": "Phân nhóm Nice 1-45, tính lệ phí nộp đơn Cục SHTT, đánh giá khả năng phân biệt theo Điều 73-74 Luật SHTT và xuất Tờ khai 08-NH chuẩn A4.",
+  "author": "VBC",
+  "license": "MIT",
+  "language": "vi",
+  "keywords": [
+    "nhan-hieu",
+    "cuc-shtt",
+    "noip",
+    "nice-classification",
+    "to-khai-08-nh",
+    "luat-shtt"
+  ],
+  "skills": [
+    "skills/vn-trademark-noip-ip-toolkit"
+  ],
+  "icon": "assets/icon.svg"
+}

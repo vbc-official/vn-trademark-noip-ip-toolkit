@@ -1,0 +1,56 @@
+{
+  "ten_nhan_hieu": "SENVIET BOTANICA",
+  "loai_nhan_hieu": "Nhãn hiệu thông thường (chữ kết hợp hình)",
+  "mau_sac": "Xanh ngọc bích (#0f5c4d), Vàng đồng (#d4a13e), Trắng (#ffffff)",
+  "mo_ta_nhan_hieu": "Nhãn hiệu gồm phần chữ 'SENVIET BOTANICA' viết in hoa cách điệu màu xanh ngọc bích, phía trên là biểu tượng bông sen cách điệu màu vàng đồng nằm trong khung tròn.",
+  "yeu_to_khong_bao_ho": "BOTANICA",
+  "chu_don": {
+    "ten_day_du": "CONG TY TNHH MAU VBC",
+    "ma_so_thue": "0100000000",
+    "dia_chi": "Số 100 Đường Mẫu Giả Định, Quận Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+    "dien_thoai": "0240000000",
+    "email": "lienhe@vbc-mau.example.vn"
+  },
+  "dai_dien_so_huu_cong_nghiep": {
+    "ten_to_chuc": "VĂN PHÒNG ĐẠI DIỆN SHTT MẪU VBC",
+    "ma_dai_dien": "0000",
+    "dia_chi": "Số 100 Đường Mẫu Giả Định, Quận Hoàn Kiếm, Thành phố Hà Nội"
+  },
+  "nhom_san_pham_dich_vu": [
+    {
+      "nhom": 3,
+      "mo_ta_nhom": "Mỹ phẩm và chế phẩm chăm sóc cá nhân không dùng cho y tế",
+      "danh_muc": [
+        "Kem dưỡng da mặt",
+        "Sữa rửa mặt",
+        "Nước hoa hồng dưỡng ẩm",
+        "Dầu gội đầu thảo mộc",
+        "Sữa tắm dưỡng thể",
+        "Son dưỡng môi",
+        "Tinh dầu thơm dùng cho mỹ phẩm",
+        "Mặt nạ dưỡng da"
+      ]
+    },
+    {
+      "nhom": 35,
+      "mo_ta_nhom": "Dịch vụ quảng cáo và bán lẻ hàng hóa",
+      "danh_muc": [
+        "Dịch vụ bán lẻ mỹ phẩm",
+        "Dịch vụ bán buôn chế phẩm chăm sóc da",
+        "Quảng cáo trực tuyến trên mạng máy tính",
+        "Quản lý kinh doanh thương mại điện tử"
+      ]
+    }
+  ],
+  "tu_khoa_san_pham_dich_vu": [
+    "kem dưỡng da",
+    "dầu gội",
+    "bán lẻ mỹ phẩm",
+    "quảng cáo trực tuyến"
+  ],
+  "nhan_hieu_doi_chung": [
+    "SENVIET NATURAL",
+    "VIETBOTANIC"
+  ],
+  "nop_truc_tuyen": false
+}

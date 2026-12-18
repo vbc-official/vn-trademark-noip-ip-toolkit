@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Bộ công cụ Nhãn hiệu Cục SHTT">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f3d5e"/>
+      <stop offset="100%" stop-color="#1b6b93"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6c453"/>
+      <stop offset="100%" stop-color="#e39d24"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="url(#bg)"/>
+  <path d="M64 24L96 36V62C96 81 82 96 64 104C46 96 32 81 32 62V36L64 24Z" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="64" cy="58" r="16" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <text x="64" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">R</text>
+  <rect x="44" y="82" width="40" height="6" rx="3" fill="url(#gold)"/>
+</svg>
